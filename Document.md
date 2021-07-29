@@ -22,5 +22,7 @@ This is the main file in this repo.
 ## gen3d.py
 `gen3d.py` will generate the `ply` file based on the `trace.txt` recorded in `3DPainter.py`. It also contains `numpy` based API to generate point cloud shapes like line, dot, sphere, and so on. 
 
+Actually, function `pc_text` in `gen3d.py` can generate any string to point cloud format.
+
 ## view3d.py
 `view3d.py` is a open3d template that you can easily browse the `ply` file you just generated. 
