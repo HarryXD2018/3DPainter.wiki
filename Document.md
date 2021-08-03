@@ -14,10 +14,13 @@ This is the main file in this repo.
 
 
 ## util3d.py
-`util3d.py` contains `matplotlib` APIs to initialize the plot, and to draw 3d lines and spheres. 3d mode will be deactivated if Variable `MODE3D` is False. `util3d.py` visualizes the 3d model during the painting progress, while the `gen3d.py` will generate the `ply` file based on the `trace.txt` recorded in `3DPainter.py`. 
+`util3d.py` contains `matplotlib` APIs to initialize the plot, and to draw 3d lines and spheres. `util3d.py` visualizes the 3d model during the painting progress, while the `gen3d.py` will generate the `ply` file based on the `trace.txt` recorded in `3DPainter.py`. 
 
 ## interaction.py
-`interaction.py` contains function to switch painting modes. 
+`interaction.py` contains the function to switch painting modes. There are 3 boolean variables: `opt.preview3d`, `opt.view3d` and `opt.export3d` namely. They are respectively in charge of:
+- matplotlib 3d preview while running the program,
+- the point cloud result after running,
+- if the point cloud result export to `ply` file. 
 
 ## gen3d.py
 `gen3d.py` will generate the `ply` file based on the `trace.txt` recorded in `3DPainter.py`. It also contains `numpy` based API to generate point cloud shapes like line, dot, sphere, and so on. 
