@@ -4,11 +4,11 @@ In `HandTrackingModule.py`, hand landmarks are extracted by `mediapipe` in a nor
 
 ## 3DPainter.py
 This is the main file in this repo. 
-* `display_init()` will generate the bottoms and texts in the Window. 
+* `display_init()` will generate the buttons and texts in the Window. 
 
 * `on_EVENT_LBUTTONDOWN()` is in charge of mouse interactions -- firstly capture the coordinate of the clicked mouse, then execute if the mouse is in a certain region. 
 
-* `save_photo()` function saves the 2d result without the bottoms. 
+* `save_photo()` function saves the 2d result without the buttons. 
 
 
 ## util3d.py
