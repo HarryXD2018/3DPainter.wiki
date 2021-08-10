@@ -15,7 +15,7 @@ Ubuntu: (Haven't tested yet)
 git clone https://github.com/HarryXD2018/3DPainter.git
 cd 3DPainter
 pip3 install -r requirements.txt    % or create a virtual environment first %
-wget https://github.com/google/mediapipe/blob/master/mediapipe/modules/hand_landmark/hand_landmark_cpu.pbtxt
+wget -c https://github.com/google/mediapipe/blob/master/mediapipe/modules/hand_landmark/hand_landmark_cpu.pbtxt
 python3 3DPainter.py
 ~~~
 
