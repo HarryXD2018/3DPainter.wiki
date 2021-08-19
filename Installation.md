@@ -30,5 +30,6 @@ To enable voice control service, you need to follow this instruction:
 2. Deploy voice control service **for free.** [LINK](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-api/)
 3. Get your `speech key` and `region`, then save them at `azure_key.txt` at the project file. 
 
+To make sure the service is enabled, run `Painter.py`. If line `Using sdk from <your region>` is printed, the service is activated successfully. 
 
 
