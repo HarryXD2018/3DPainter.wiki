@@ -1,3 +1,4 @@
+# Installation
 Please install Python 3 in the first place. 
 
 
@@ -22,5 +23,12 @@ touch trace.txt
 mkdir output
 python3 3DPainter.py
 ~~~
+
+# Voice Control Service
+To enable voice control service, you need to follow this instruction:
+1. Register an MS Azure account. 
+2. Deploy voice control service **for free.** [LINK](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-api/)
+3. Get your `speech key` and `region`, then save them at `azure_key.txt` at the project file. 
+
 
 
